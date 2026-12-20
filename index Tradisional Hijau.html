@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Undangan Pernikahan Wahyu &amp; Layla</title>
+
+<!-- ★ GANTI: Open Graph untuk pratinjau link WhatsApp.
+     og:image WAJIB URL absolut (https://...), ukuran ideal 1200x630 px, di bawah ±300 KB. -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Undangan Pernikahan Wahyu &amp; Layla">
+<meta property="og:description" content="Ahad, 27 Desember 2026 • Sambirejo, Kec. Geger, Kab. Madiun. Dengan penuh suka cita kami mengundang Anda hadir di hari bahagia kami.">
+<meta property="og:image" content="https://DOMAINMU.com/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://DOMAINMU.com/">
+<meta property="og:locale" content="id_ID">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#07291E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@300;400;500&family=Pinyon+Script&display=swap" rel="stylesheet">
+
+<style>
+/* ===== PALET: Royal Emerald Gold ===== */
+:root{
+  --em:#07291E;      /* Deep Forest Emerald */
+  --em2:#0d3f2f;
+  --velvet:#041C14;  /* Deep Velvet Green */
+  --gold:#D4AF37;    /* Rich Gold Foil */
+  --champ:#F1D382;   /* Champagne Gold */
+  --ivory:#FAF6F0;   /* Warm Ivory */
+  --goldgrad:linear-gradient(135deg,#a97f17 0%,#F1D382 42%,#D4AF37 60%,#8f6d14 100%);
+  --script:'Pinyon Script','Snell Roundhand',cursive;
+  --serif:'Cormorant Garamond',Georgia,serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:300 .9rem/1.75 'Montserrat',system-ui,sans-serif;color:var(--ivory);background:var(--velvet);-webkit-font-smoothing:antialiased}
+body.locked{overflow:hidden}
+.gt{background:var(--goldgrad);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.script{font-family:var(--script);font-weight:400}
+.serif{font-family:var(--serif)}
+.soft{color:rgba(250,246,240,.78)}
+
+/* ===== LATAR PROSEDURAL (gradien CSS + pakis SVG) ===== */
+#bg,.cbg{position:fixed;inset:0;overflow:hidden;pointer-events:none}
+#bg{z-index:-1;background:var(--velvet)}
+.cbg{position:absolute;z-index:0}
+.gl{position:absolute;inset:0;
+  background:
+    radial-gradient(ellipse at 50% 36%,rgba(212,175,55,.14),transparent 56%),
+    radial-gradient(ellipse at 50% 105%,#0f4a38,transparent 70%),
+    linear-gradient(180deg,#0a3326,#07291E 45%,#041C14)}
+.gl::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 38%,rgba(241,211,130,.16),transparent 48%);animation:amb 7s ease-in-out infinite alternate}
+@keyframes amb{from{opacity:.25}to{opacity:1}}
+.fn{position:absolute;width:min(60vw,300px);height:min(60vw,300px);opacity:.8}
+.f1{top:0;left:0;transform:scaleY(-1)}
+.f2{top:0;right:0;transform:scale(-1,-1)}
+.f3{bottom:0;left:0}
+.f4{bottom:0;right:0;transform:scaleX(-1)}
+#bg .fn{opacity:.5}
+
+#fx{position:fixed;inset:0;width:100%;height:100%;z-index:150;pointer-events:none}
+
+/* ===== TOMBOL ===== */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;cursor:pointer;text-decoration:none;
+  font:500 .76rem 'Montserrat',sans-serif;letter-spacing:.16em;color:var(--champ);
+  padding:13px 30px;border-radius:12px;border:1px solid var(--gold);
+  background:linear-gradient(180deg,rgba(212,175,55,.2),rgba(212,175,55,.04));
+  box-shadow:0 0 0 3px var(--velvet),0 0 0 4px rgba(212,175,55,.55),0 0 20px rgba(212,175,55,.22);
+  transition:background .25s,color .25s,transform .15s}
+.btn:hover{background:var(--gold);color:var(--velvet)}
+.btn:active{transform:scale(.97)}
+.btn:focus-visible,.field:focus-visible,.music:focus-visible{outline:2px solid var(--champ);outline-offset:4px}
+.btn.sm{padding:10px 20px;font-size:.7rem}
+.btn svg{width:18px;height:18px}
+
+/* ===== SAMPUL ===== */
+.cover{position:fixed;inset:0;z-index:100;background:var(--velvet);color:var(--ivory);text-align:center;
+  display:flex;overflow-y:auto;transition:transform 1.2s cubic-bezier(.77,0,.18,1)}
+.cover.open{transform:translateY(-100%)}
+.cover::before,.cover::after{content:"";position:absolute;pointer-events:none;z-index:2}
+.cover::before{inset:12px;border:1px solid rgba(212,175,55,.7)}
+.cover::after{inset:18px;border:1px solid rgba(212,175,55,.25)}
+.co{position:absolute;width:48px;height:48px;z-index:2;pointer-events:none}
+.c1{top:12px;left:12px}.c2{top:12px;right:12px;transform:scaleX(-1)}
+.c3{bottom:12px;left:12px;transform:scaleY(-1)}.c4{bottom:12px;right:12px;transform:scale(-1)}
+.cin{position:relative;z-index:1;margin:auto;width:100%;max-width:420px;padding:40px 26px}
+.pre{font:italic 400 1.15rem var(--serif);color:var(--champ)}
+.cover .nm{font-size:clamp(2.7rem,13.5vw,3.6rem);line-height:1.15;margin:2px 0 4px}
+.cover .tgl{font:400 .82rem 'Montserrat',sans-serif;letter-spacing:.06em;color:var(--ivory)}
+.medal{width:min(48vw,30vh,215px);width:min(48vw,30dvh,215px);aspect-ratio:1;margin:14px auto 10px;filter:drop-shadow(0 0 18px rgba(212,175,55,.3))}
+.medal svg{width:100%;height:100%;display:block}
+.medal{position:relative}
+.medal-foto{position:absolute;top:50%;left:50%;width:68%;height:68%;transform:translate(-50%,-50%);border-radius:50%;object-fit:cover;object-position:center top;border:2px solid var(--gold)}
+.ring{animation:spin 90s linear infinite;transform-box:fill-box;transform-origin:center}
+@keyframes spin{to{transform:rotate(360deg)}}
+.tamu .lead{font-size:.74rem;color:rgba(250,246,240,.75)}
+.tamu h2{font:italic 500 1.5rem/1.25 var(--serif);color:var(--champ);margin:2px 0 14px;word-break:break-word}
+.cdlabel{font:italic 400 .98rem var(--serif);color:var(--champ);margin-bottom:6px}
+.cover .btn{margin-top:16px}
+
+/* ===== HITUNG MUNDUR ===== */
+.cd{display:flex;justify-content:center;align-items:center;gap:6px}
+.cdb{width:clamp(54px,17vw,68px);padding:8px 2px 5px;border:1px solid var(--gold);border-radius:9px;background:rgba(4,28,20,.65)}
+.cdb b{display:block;font:500 1.65rem/1.1 var(--serif);color:var(--champ)}
+.cdb small{font-size:.58rem;letter-spacing:.06em;color:rgba(250,246,240,.8)}
+.cd i{font-style:normal;color:var(--gold);font-size:1.2rem}
+.cd .done{font:italic 500 1.2rem var(--serif);color:var(--champ)}
+
+/* ===== ISI ===== */
+.wrap{position:relative;max-width:480px;margin:0 auto;background:rgba(4,28,20,.5);border-inline:1px solid rgba(212,175,55,.2)}
+.sec{padding:66px 26px;text-align:center}
+.sec + .sec{border-top:1px solid rgba(212,175,55,.2)}
+.sub{font:italic 400 1.1rem var(--serif);color:var(--champ)}
+.ttl{font-size:2.6rem;line-height:1.2;margin:2px 0 4px}
+.sec p{font-size:.86rem}
+.hero{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.hero .nm{font-size:clamp(2.9rem,14vw,3.8rem);line-height:1.15;margin:4px 0}
+.hero .medal{margin:10px auto 8px}
+.full{font:500 1.05rem/1.5 var(--serif);color:var(--champ)}
+.full em{display:block;font-family:var(--script);font-style:normal;font-size:1.4rem;color:var(--gold);line-height:1.1}
+.hint{margin-top:30px;font-size:.7rem;letter-spacing:.1em;color:var(--gold)}
+.hint::after{content:"";display:block;width:1px;height:36px;margin:8px auto 0;background:var(--gold);animation:drop 1.9s infinite}
+@keyframes drop{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+.orn{display:flex;align-items:center;justify-content:center;gap:10px;margin:22px auto;max-width:220px}
+.orn::before,.orn::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+.orn::after{background:linear-gradient(270deg,transparent,var(--gold))}
+.orn i{width:7px;height:7px;border:1px solid var(--gold);transform:rotate(45deg)}
+.salam{font:500 1.3rem var(--serif);color:var(--champ);margin-bottom:12px}
+.ayat{font:italic 400 1.15rem/1.8 var(--serif)}
+.ref{font-size:.74rem;letter-spacing:.12em;color:var(--gold);margin-top:10px}
+
+.person{margin:28px 0}
+.photo{width:176px;height:176px;margin:0 auto 16px;position:relative;border-radius:50%;border:1px solid var(--gold);padding:7px;box-shadow:0 0 22px rgba(212,175,55,.2)}
+.photo::before{content:attr(data-i);position:absolute;inset:7px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  background:radial-gradient(circle at 50% 35%,#0f5a42,#041C14);font:400 4rem var(--script);color:var(--champ);border:1px solid rgba(212,175,55,.5)}
+.photo img{position:absolute;inset:7px;width:calc(100% - 14px);height:calc(100% - 14px);object-fit:cover;border-radius:50%}
+.person h3{font:500 1.7rem/1.25 var(--serif);color:var(--champ)}
+.ortu{margin-top:8px}
+.amp{font:400 3rem/1 var(--script);color:var(--gold)}
+
+.card{position:relative;margin-top:26px;padding:30px 22px;border:1px solid rgba(212,175,55,.65);border-radius:14px;
+  background:linear-gradient(160deg,rgba(13,63,47,.8),rgba(4,28,20,.9))}
+.card::after{content:"";position:absolute;inset:5px;border:1px solid rgba(212,175,55,.25);border-radius:10px;pointer-events:none}
+.card h3{font:italic 500 1.25rem var(--serif);color:var(--gold);margin-bottom:6px}
+.card .big{font:500 1.45rem/1.35 var(--serif);color:var(--champ)}
+.card .btn{margin-top:18px}
+.bank .nm2{font-size:.74rem;letter-spacing:.14em;color:var(--gold)}
+.bank .no{font:500 1.8rem var(--serif);letter-spacing:.1em;color:var(--champ);margin:4px 0 2px;word-break:break-all}
+
+.field{width:100%;margin-top:22px;padding:13px 16px;font:300 .9rem 'Montserrat',sans-serif;color:var(--ivory);text-align:center;
+  background:rgba(4,28,20,.7);border:1px solid var(--gold);border-radius:10px}
+.field::placeholder{color:rgba(250,246,240,.5)}
+.rsvp{display:flex;flex-direction:column;gap:12px;margin-top:20px;align-items:center}
+.closing .nm{font-size:3rem;line-height:1.2;margin-top:8px}
+footer{padding:26px 20px 92px;text-align:center;font-size:.7rem;letter-spacing:.12em;color:rgba(212,175,55,.8)}
+
+.music{position:fixed;bottom:18px;right:max(14px,calc(50% - 226px));z-index:90;width:44px;height:44px;border-radius:50%;cursor:pointer;
+  background:var(--em);border:1px solid var(--gold);color:var(--champ);display:none;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(0,0,0,.4)}
+.music.show{display:flex}
+.music svg{width:20px;height:20px}
+.music .off{display:none}.music.muted .on{display:none}.music.muted .off{display:block}
+.music.playing:not(.muted){animation:pulse 2.4s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(212,175,55,.55)}70%{box-shadow:0 0 0 12px rgba(212,175,55,0)}100%{box-shadow:0 0 0 0 rgba(212,175,55,0)}}
+.toast{position:fixed;left:50%;bottom:76px;z-index:200;transform:translate(-50%,20px);opacity:0;pointer-events:none;max-width:90vw;text-align:center;
+  background:var(--em);color:var(--champ);border:1px solid var(--gold);padding:11px 20px;font-size:.8rem;border-radius:999px;transition:.35s}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01ms!important}}
+
+</style>
+</head>
+<body class="locked">
+
+<!-- Definisi grafis bersama (gradien emas, pakis, ornamen sudut) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+  <linearGradient id="gd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#B8901F"/><stop offset=".5" stop-color="#F1D382"/><stop offset="1" stop-color="#D4AF37"/></linearGradient>
+  <radialGradient id="mg" cx=".5" cy=".4" r=".75"><stop offset="0" stop-color="#11634a"/><stop offset="1" stop-color="#041C14"/></radialGradient>
+  <clipPath id="mc"><circle r="64"/></clipPath>
+  <g id="fern" fill="url(#gd)" fill-opacity=".9" stroke="#F1D382" stroke-opacity=".45" stroke-width=".4"></g>
+  <g id="flr" fill="none" stroke="#D4AF37" stroke-linecap="round">
+    <path d="M2 58V20Q2 2 20 2H58" stroke-width="1.3"/><path d="M9 58V24Q9 9 24 9H58" stroke-width=".6"/>
+    <path d="M15 42c0-11 9-15 15-10s2 13-6 11-7-7-3-10" stroke-width="1"/><path d="M42 15c11 0 15 9 10 15s-13 2-11-6 7-7 10-3" stroke-width="1"/>
+    <circle cx="3" cy="3" r="2.6" fill="#D4AF37" stroke="none"/>
+  </g>
+</defs></svg>
+
+<div id="bg" aria-hidden="true"></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+
+<!-- ================= SAMPUL ================= -->
+<section class="cover" id="cover">
+  <div class="cbg" aria-hidden="true"></div>
+  <svg class="co c1" viewBox="0 0 60 60"><use href="#flr"/></svg>
+  <svg class="co c2" viewBox="0 0 60 60"><use href="#flr"/></svg>
+  <svg class="co c3" viewBox="0 0 60 60"><use href="#flr"/></svg>
+  <svg class="co c4" viewBox="0 0 60 60"><use href="#flr"/></svg>
+
+  <div class="cin">
+    <p class="pre">The Wedding of</p>
+    <h1 class="nm script gt">Wahyu &amp; Layla</h1>
+    <p class="tgl">Ahad, 27 Desember 2026 • Madiun</p>
+
+    <div class="medal" aria-hidden="true"></div>
+
+    <div class="tamu">
+      <p class="lead">Kepada Yth. Bapak/Ibu/Saudara/i</p>
+      <h2 id="guestName">Bapak/Ibu/Saudara/i</h2>
+    </div>
+
+  <p class="cdlabel" style="display:none">Menuju hari bahagia</p>
+<div class="cd" aria-live="off" style="display:none"></div>
+
+    <button class="btn" id="openBtn" type="button">Buka Undangan
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+    </button>
+  </div>
+</section>
+
+<!-- Musik latar ★ GANTI: pastikan file musik.mp3 ada di folder yang sama -->
+<audio id="bgm" src="musik.mp3" loop preload="auto"></audio>
+
+<button class="music" id="musicBtn" type="button" aria-label="Matikan / nyalakan musik">
+  <svg class="on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>
+  <svg class="off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="m16 9 5 6M21 9l-5 6"/></svg>
+</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- ================= ISI UNDANGAN ================= -->
+<div class="wrap">
+
+  <section class="sec hero">
+    <p class="sub">Pernikahan Kami</p>
+    <h1 class="nm script gt">Wahyu &amp; Layla</h1>
+    <div class="medal" aria-hidden="true"></div>
+    <p class="full">Wahyu Ramadlani, S.Pd<em>&amp;</em>Layla Qoriatul Masfirah, S.Pd</p>
+    <div class="orn"><i></i></div>
+    <p class="serif" style="font-size:1.15rem;color:var(--champ)">Ahad, 27 Desember 2026</p>
+    <div class="hint">Gulir ke bawah</div>
+  </section>
+
+  <section class="sec">
+    <p class="salam">Assalamu'alaikum Warahmatullahi Wabarakatuh</p>
+    <p class="soft">Dengan memohon rahmat dan ridha Allah SWT, kami bermaksud menyelenggarakan pernikahan putra-putri kami.</p>
+    <div class="orn"><i></i></div>
+    <!-- ★ GANTI (opsional): ayat / kutipan -->
+    <p class="ayat">“Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang.”</p>
+    <p class="ref">QS. Ar-Rum : 21</p>
+  </section>
+
+  <section class="sec">
+    <p class="sub">Mempelai</p>
+    <h2 class="ttl script gt">Dua Hati, Satu Doa</h2>
+    <div class="orn"><i></i></div>
+
+    <!-- Foto (opsional): mempelai-pria.jpg / mempelai-wanita.jpg di folder yang sama; kalau belum ada tampil inisial -->
+    <div class="person">
+      <div class="photo" data-i="W"><img src="mempelai-pria.jpg" alt="Foto Wahyu Ramadlani" onerror="this.remove()"></div>
+      <h3>Wahyu Ramadlani, S.Pd</h3>
+      <p class="ortu soft">Putra dari<br>Bpk. KH. Syamsuddin &amp; Ibu Hj. Muawanah</p>
+    </div>
+    <div class="amp gt">&amp;</div>
+    <div class="person">
+      <div class="photo" data-i="L"><img src="mempelai-wanita.jpg" alt="Foto Layla Qoriatul Masfirah" onerror="this.remove()"></div>
+      <h3>Layla Qoriatul Masfirah, S.Pd</h3>
+      <p class="ortu soft">Putri dari<br>Bpk. KH. Mashuri &amp; Ibu Hj. Sundariyati</p>
+    </div>
+  </section>
+
+  <section class="sec">
+    <p class="sub">Save the Date</p>
+    <h2 class="ttl script gt">Resepsi Pernikahan</h2>
+    <div class="card">
+      <h3>Hari &amp; Waktu</h3>
+      <div class="big">Ahad, 27 Desember 2026</div>
+      <p class="soft">Pukul 10.00 WIB – selesai</p>
+      <div class="orn"><i></i></div>
+      <h3>Lokasi</h3>
+      <div class="big">Rumah Bpk. KH. Syamsuddin</div>
+      <p class="soft">RT/RW 01/01, Sambirejo, Kec. Geger,<br>Kab. Madiun</p>
+      <!-- ★ GANTI (disarankan): link Google Maps yang tepat ke rumahnya (Google Maps → Bagikan → Salin link) -->
+      <a class="btn sm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Sambirejo+Geger+Madiun">Buka Google Maps</a>
+    </div>
+  </section>
+
+  <section class="sec">
+    <p class="sub">Menuju hari bahagia</p>
+    <h2 class="ttl script gt">Hitung Mundur</h2>
+    <div class="cd" style="margin-top:22px"></div>
+  </section>
+
+  <section class="sec">
+    <p class="sub">Amplop Digital</p>
+    <h2 class="ttl script gt">Tanda Kasih</h2>
+    <div class="orn"><i></i></div>
+    <p class="soft">Kehadiran dan doa restu Anda adalah hadiah terindah bagi kami. Namun bila ingin memberikan tanda kasih, dapat melalui:</p>
+
+    <!-- ★ GANTI: nama bank, nomor rekening, atas nama. Nomor di data-copy = yang disalin saat tombol ditekan -->
+    <div class="card bank">
+      <div class="nm2">Bank BCA</div>
+      <div class="no">1234567890</div>
+      <p class="soft">a.n. Wahyu Ramadlani</p>
+      <button class="btn sm" type="button" data-copy="1234567890">Salin Nomor Rekening</button>
+    </div>
+    <!-- Rekening kedua (hapus blok ini kalau tidak perlu) -->
+    <div class="card bank">
+      <div class="nm2">Bank BRI</div>
+      <div class="no">0987654321</div>
+      <p class="soft">a.n. Layla Qoriatul Masfirah</p>
+      <button class="btn sm" type="button" data-copy="0987654321">Salin Nomor Rekening</button>
+    </div>
+  </section>
+
+  <section class="sec">
+    <p class="sub">RSVP</p>
+    <h2 class="ttl script gt">Konfirmasi Kehadiran</h2>
+    <div class="orn"><i></i></div>
+    <p class="soft">Mohon konfirmasi kehadiran Anda agar kami dapat mempersiapkan segalanya dengan baik.</p>
+    <input class="field" id="rsvpName" type="text" maxlength="60" placeholder="Nama Anda" autocomplete="name">
+    <div class="rsvp">
+      <button class="btn" type="button" id="rsvpYes">Saya Akan Hadir</button>
+      <button class="btn sm" type="button" id="rsvpNo">Berhalangan Hadir</button>
+    </div>
+  </section>
+
+  <section class="sec closing">
+    <p class="soft">Merupakan kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu.</p>
+    <div class="orn"><i></i></div>
+    <p class="salam">Wassalamu'alaikum Warahmatullahi Wabarakatuh</p>
+    <h2 class="nm script gt">Wahyu &amp; Layla</h2>
+  </section>
+
+  <footer>WAHYU &amp; LAYLA • 27.12.2026</footer>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ★ GANTI: PENGATURAN UTAMA */
+  var CONFIG = {
+    eventDate : '2026-12-27T10:00:00+07:00',   // tanggal & jam acara (WIB = +07:00)
+    waNumber  : '6281234567890',               // ★ nomor WhatsApp tujuan RSVP, format 62xxxx (tanpa + dan tanpa 0 di depan)
+    coupleName: 'Wahyu & Layla',
+    eventText : 'Ahad, 27 Desember 2026 pukul 10.00 WIB',
+    placeText : 'Rumah Bpk. KH. Syamsuddin, RT/RW 01/01, Sambirejo, Kec. Geger, Kab. Madiun',
+    defaultGuest: 'Bapak/Ibu/Saudara/i'
+  };
+
+  var $ = function (id) { return document.getElementById(id); };
+  var $$ = function (q) { return Array.prototype.slice.call(document.querySelectorAll(q)); };
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+  /* ---------- Grafis prosedural: pakis, latar, medali ---------- */
+  function fernMarkup() {
+    var f = function (n) { return n.toFixed(1); };
+    var s = '<path d="M0 0Q14 -75 -6 -150" fill="none" stroke="#D4AF37" stroke-opacity="1" stroke-width="1.3"/>';
+    for (var i = 1; i <= 17; i++) {
+      var t = i / 18, u = 1 - t;
+      var x = 2 * u * t * 14 - t * t * 6, y = -150 * (t * t) - 150 * u * t;
+      var ang = Math.atan2(-150, 28 * u - 40 * t) * 180 / Math.PI;
+      var l = 28 * (1 - t * .72) + 5;
+      var leaf = 'M0 0Q' + f(l * .5) + ' ' + f(-l * .3) + ' ' + f(l) + ' 0Q' + f(l * .5) + ' ' + f(l * .3) + ' 0 0Z';
+      [58, -58].forEach(function (d) {
+        s += '<path d="' + leaf + '" transform="translate(' + f(x) + ' ' + f(y) + ') rotate(' + f(ang + d) + ')"/>';
+      });
+    }
+    return s;
+  }
+  $('fern').innerHTML = fernMarkup();
+
+  var cluster = [[8, 1], [36, .86], [64, .7]].map(function (a) {
+    return '<g transform="translate(16 188) rotate(' + a[0] + ') scale(' + a[1] + ')"><use href="#fern"/></g>';
+  }).join('') + '<circle cx="16" cy="188" r="3" fill="#D4AF37"/>';
+  var bgHTML = '<div class="gl"></div>' + [1, 2, 3, 4].map(function (n) {
+    return '<svg class="fn f' + n + '" viewBox="0 0 200 200">' + cluster + '</svg>';
+  }).join('');
+  $('bg').innerHTML = bgHTML;
+  document.querySelector('.cbg').innerHTML = bgHTML;
+
+  var petals = '';
+  for (var i = 0; i < 24; i++) petals += '<path d="M0 -80q5 -8 0 -17q-5 9 0 17z" transform="rotate(' + i * 15 + ')"/>';
+  var couple =
+    '<g fill="url(#gd)" stroke="#041C14" stroke-width="1.2">' +
+      '<path d="M104 98Q103 70 122 69Q142 70 142 98Q142 118 149 134L152 175H106L108 136Q104 118 104 98Z"/>' +   // mempelai wanita (hijab)
+      '<ellipse cx="116" cy="96" rx="9.5" ry="13" fill="#F1D382" stroke="none"/>' +
+      '<path d="M127 74Q139 92 135 122" fill="none" stroke="#041C14" stroke-opacity=".4"/>' +
+      '<path d="M44 175L47 140Q52 120 78 115H92Q108 120 112 140L115 175Z"/>' +                                 // mempelai pria
+      '<rect x="78" y="105" width="12" height="13" stroke="none"/>' +
+      '<ellipse cx="84" cy="93" rx="13" ry="16" fill="#F1D382"/>' +
+      '<path d="M70.5 82L71 66Q84 61 97 66L97.5 82Q84 77 70.5 82Z"/>' +                                         // songkok
+      '<path d="M78 116L84 130L90 116" fill="none" stroke-width="1.4"/>' +
+    '</g>';
+  var medal =
+    '<svg viewBox="-100 -100 200 200"><g class="ring" fill="url(#gd)" fill-opacity=".9">' + petals + '</g>' +
+    '<circle r="77" fill="none" stroke="#D4AF37" stroke-width="1.4"/>' +
+    '<circle r="73" fill="none" stroke="#F1D382" stroke-width=".7" stroke-dasharray="1 3.5"/>' +
+    '<circle r="68" fill="url(#mg)" stroke="#D4AF37" stroke-width="2"/></svg>' +
+    '<img src="foto.jpg" alt="Wahyu dan Layla" class="medal-foto">';
+  $$('.medal').forEach(function (el) { el.innerHTML = medal; });
+
+  /* ---------- 1. Nama tamu dari ?to=Nama+Tamu ---------- */
+  var guest = '';
+  try { guest = (new URLSearchParams(location.search).get('to') || '').trim().slice(0, 60); } catch (e) {}
+  $('guestName').textContent = guest || CONFIG.defaultGuest;   // textContent = aman dari injeksi HTML
+  if (guest) $('rsvpName').value = guest;
+
+  /* ---------- Toast ---------- */
+  var toastTimer;
+  function toast(msg) {
+    var t = $('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { t.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 2. Buka undangan + musik ---------- */
+  var cover = $('cover'), bgm = $('bgm'), musicBtn = $('musicBtn'), opened = false;
+
+  $('openBtn').addEventListener('click', function () {
+    if (opened) return;
+    opened = true;
+    cover.classList.add('open');
+    document.body.classList.remove('locked');
+    window.scrollTo(0, 0);
+    bgm.muted = false;
+    var p = bgm.play();
+    if (p && p.catch) p.catch(function () {});     // file musik belum ada / diblokir browser
+    musicBtn.classList.add('show');
+    setTimeout(function () { cover.style.display = 'none'; }, 1300);
+  });
+
+  bgm.addEventListener('playing', function () { musicBtn.classList.add('playing'); });
+  bgm.addEventListener('pause', function () { musicBtn.classList.remove('playing'); });
+  musicBtn.addEventListener('click', function () {
+    if (bgm.paused) {
+      bgm.muted = false; musicBtn.classList.remove('muted');
+      var p = bgm.play(); if (p && p.catch) p.catch(function () {});
+      return;
+    }
+    bgm.muted = !bgm.muted;
+    musicBtn.classList.toggle('muted', bgm.muted);
+  });
+  document.addEventListener('visibilitychange', function () {
+    if (!opened) return;
+    if (document.hidden) bgm.pause();
+    else if (!bgm.muted) { var p = bgm.play(); if (p && p.catch) p.catch(function () {}); }
+  });
+
+  /* ---------- 3. Hitung mundur (sampul + bagian tengah) ---------- */
+  var units = ['Hari', 'Jam', 'Menit', 'Detik'];
+  $$('.cd').forEach(function (el) {
+    el.innerHTML = units.map(function (u, i) {
+      return '<div class="cdb"><b data-u="' + i + '">00</b><small>' + u + '</small></div>' + (i < 3 ? '<i>:</i>' : '');
+    }).join('');
+  });
+  var target = new Date(CONFIG.eventDate).getTime(), timer;
+  function pad(n) { return n < 10 ? '0' + n : '' + n; }
+  function tick() {
+    if (isNaN(target)) return;
+    var diff = target - Date.now();
+    if (diff <= 0) {
+      $$('.cd').forEach(function (el) { el.innerHTML = '<p class="done">Alhamdulillah, hari bahagia telah tiba 🤍</p>'; });
+      clearInterval(timer);
+      return;
+    }
+    var s = Math.floor(diff / 1000);
+    var v = [Math.floor(s / 86400), Math.floor(s % 86400 / 3600), Math.floor(s % 3600 / 60), s % 60];
+    $$('.cd b').forEach(function (b) { b.textContent = pad(v[b.getAttribute('data-u')]); });
+  }
+  timer = setInterval(tick, 1000);
+  tick();
+
+  /* ---------- 4. Salin nomor rekening ---------- */
+  function fallbackCopy(text) {
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.setAttribute('readonly', '');
+    ta.style.cssText = 'position:fixed;top:0;left:0;opacity:0';
+    document.body.appendChild(ta);
+    ta.select(); ta.setSelectionRange(0, 999);
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) {}
+    document.body.removeChild(ta);
+    return ok;
+  }
+  $$('[data-copy]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var text = btn.getAttribute('data-copy');
+      var done = function (ok) { toast(ok ? 'Nomor rekening tersalin ✓' : 'Gagal menyalin, salin manual ya'); };
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(fallbackCopy(text)); });
+      } else done(fallbackCopy(text));
+    });
+  });
+
+  /* ---------- 5. RSVP via WhatsApp ---------- */
+  function sendRSVP(yes) {
+    var name = $('rsvpName').value.trim();
+    if (!name) { toast('Isi nama Anda dulu ya'); $('rsvpName').focus(); return; }
+    var msg = yes
+      ? 'Assalamu\'alaikum, saya *' + name + '* ingin mengonfirmasi bahwa saya *InsyaAllah akan hadir* pada pernikahan ' +
+        CONFIG.coupleName + ' pada ' + CONFIG.eventText + ' di ' + CONFIG.placeText + '. Terima kasih 🙏'
+      : 'Assalamu\'alaikum, saya *' + name + '* mohon maaf *belum bisa hadir* pada pernikahan ' +
+        CONFIG.coupleName + ' pada ' + CONFIG.eventText + '. Semoga acaranya berjalan lancar dan penuh berkah. Terima kasih 🙏';
+    window.open('https://wa.me/' + CONFIG.waNumber + '?text=' + encodeURIComponent(msg), '_blank', 'noopener');
+  }
+  $('rsvpYes').addEventListener('click', function () { sendRSVP(true); });
+  $('rsvpNo').addEventListener('click', function () { sendRSVP(false); });
+
+  /* ---------- 6. Partikel emas (melayang + percikan saat disentuh) ---------- */
+  if (!reduce) {
+    var cv = $('fx'), cx = cv.getContext('2d'), W = 0, H = 0, P = [];
+    var size = function () {
+      var d = Math.min(window.devicePixelRatio || 1, 2);
+      W = innerWidth; H = innerHeight;
+      cv.width = W * d; cv.height = H * d;
+      cx.setTransform(d, 0, 0, d, 0, 0);
+    };
+    size();
+    addEventListener('resize', size);
+    for (var k = 0; k < 42; k++) {
+      P.push({ x: Math.random() * W, y: Math.random() * H, vx: (Math.random() - .5) * .25, vy: -(.15 + Math.random() * .45),
+               r: .6 + Math.random() * 1.8, a: .25 + Math.random() * .7, tw: Math.random() * 6.28, b: false });
+    }
+    var burst = function (x, y, n) {
+      for (var j = 0; j < n && P.length < 240; j++) {
+        P.push({ x: x, y: y, vx: (Math.random() - .5) * 2.6, vy: (Math.random() - .5) * 2.6 - .4,
+                 r: 1 + Math.random() * 1.6, l: 1, tw: 0, b: true });
+      }
+    };
+    addEventListener('pointermove', function (e) { if (Math.random() < .3) burst(e.clientX, e.clientY, 1); });
+    addEventListener('pointerdown', function (e) { burst(e.clientX, e.clientY, 14); });
+    var frame = function () {
+      cx.clearRect(0, 0, W, H);
+      for (var n = P.length - 1; n >= 0; n--) {
+        var p = P[n], a;
+        p.x += p.vx; p.y += p.vy; p.tw += .04;
+        if (p.b) {
+          p.vx *= .97; p.vy = p.vy * .97 + .01; p.l -= .02;
+          if (p.l <= 0) { P.splice(n, 1); continue; }
+          a = p.l;
+        } else {
+          a = p.a * (.55 + .45 * Math.sin(p.tw));
+          if (p.y < -5) { p.y = H + 5; p.x = Math.random() * W; }
+          if (p.x < -5) p.x = W + 5; else if (p.x > W + 5) p.x = -5;
+        }
+        cx.fillStyle = p.b ? '#F1D382' : '#D4AF37';
+        cx.globalAlpha = a * .18; cx.beginPath(); cx.arc(p.x, p.y, p.r * 3, 0, 6.283); cx.fill();
+        cx.globalAlpha = a;       cx.beginPath(); cx.arc(p.x, p.y, p.r, 0, 6.283); cx.fill();
+      }
+      requestAnimationFrame(frame);
+    };
+    frame();
+  }
+})();
+</script>
+</body>
+</html>
